@@ -19,7 +19,7 @@ async function runTests() {
   const loginRes = await fetch(`${BASE_URL}/api/auth/login`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ username: 'admin', password: '090717' })
+    body: JSON.stringify({ username: 'admin', password: 'admin' })
   });
   assert.strictEqual(loginRes.status, 200, 'Login should return 200');
   const loginData = await loginRes.json();

@@ -137,7 +137,7 @@ As requested, the following obsolete and simulation features have been completel
 ## 6. Default Administrator Credentials
 
 - **Username**: `admin`
-- **Password**: `090717`
+- **Password**: `admin`
 - Passwords are encrypted with `bcrypt`. Sessions use signed JWTs.
 
 ---

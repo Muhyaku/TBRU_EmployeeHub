@@ -46,13 +46,13 @@ export function initDatabase() {
 
   if (userResult.count === 0) {
     const salt = bcrypt.genSaltSync(10);
-    const hash = bcrypt.hashSync('090717', salt);
+    const hash = bcrypt.hashSync('admin', salt);
     const insertAdmin = db.prepare(`
       INSERT INTO users (username, email, password_hash, full_name, role)
       VALUES (?, ?, ?, ?, ?)
     `);
     insertAdmin.run('admin', 'admin@employeehub.local', hash, 'Administrator', 'admin');
-    console.log('[Database] Default admin user initialized (admin / 090717)');
+    console.log('[Database] Default admin user initialized (admin / admin)');
   }
 
   // NOTE: Absolutely NO dummy employees or attendance records are created.

@@ -5,7 +5,7 @@ import { useAuth } from '../context/AuthContext';
 export const LoginPage: React.FC = () => {
   const { login } = useAuth();
   const [username, setUsername] = useState('admin');
-  const [password, setPassword] = useState('090717');
+  const [password, setPassword] = useState('admin');
   const [error, setError] = useState<string | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
@@ -119,7 +119,7 @@ export const LoginPage: React.FC = () => {
             <span className="font-semibold text-slate-700">Initial Admin Credentials:</span>
             <div className="mt-1 flex items-center justify-between font-mono text-[11px] text-slate-600">
               <span>user: <strong className="text-slate-800">admin</strong></span>
-              <span>pass: <strong className="text-slate-800">admin123</strong></span>
+              <span>pass: <strong className="text-slate-800">admin</strong></span>
             </div>
           </div> */}
         </div>
