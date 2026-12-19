@@ -1,0 +1,12 @@
+{
+  "name": "employee-hub",
+  "version": "1.0.0",
+  "description": "Employee Hub — Enterprise Employee Management System",
+  "private": true,
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev:backend": "node --watch backend/src/server.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}
